@@ -44,5 +44,5 @@ python main.py
 
 ## Author
 
-- Venkat Sai
-- INTERN ID : CITS1589
+- Killamsetti Harsha Vardhan
+- INTERN ID : CITS2052
